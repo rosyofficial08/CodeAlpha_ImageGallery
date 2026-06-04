@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Image Gallery</h1>
+
+    <div id="filterButtons">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('city')">City</button>
+        <button onclick="filterImages('animal')">Animal</button>
+    </div>
+
+    <div id="gallery">
+
+        <!-- Nature -->
+        <div id="nature1" class="gallery-item nature">
+            <img src="https://picsum.photos/id/10/600/400" alt="">
+        </div>
+
+        <div id="nature2" class="gallery-item nature">
+            <img src="https://picsum.photos/id/11/600/400" alt="">
+        </div>
+
+        <div id="nature3" class="gallery-item nature">
+            <img src="https://picsum.photos/id/12/600/400" alt="">
+        </div>
+
+        <!-- City -->
+        <div id="city1" class="gallery-item city">
+            <img src="https://picsum.photos/id/1011/600/400" alt="">
+        </div>
+
+        <div id="city2" class="gallery-item city">
+            <img src="https://picsum.photos/id/1012/600/400" alt="">
+        </div>
+
+        <div id="city3" class="gallery-item city">
+            <img src="https://picsum.photos/id/1013/600/400" alt="">
+        </div>
+
+        <!-- Animal -->
+        <div id="animal1" class="gallery-item animal">
+            <img src="https://picsum.photos/id/1025/600/400" alt="">
+        </div>
+
+        <div id="animal2" class="gallery-item animal">
+            <img src="https://picsum.photos/id/237/600/400" alt="">
+        </div>
+
+        <div id="animal3" class="gallery-item animal">
+            <img src="https://picsum.photos/id/593/600/400" alt="">
+        </div>
+
+    </div>
+
+    <!-- Lightbox -->
+
+    <div id="lightbox">
+
+        <span id="closeBtn">&times;</span>
+
+        <button id="prevBtn">&#10094;</button>
+
+        <img id="lightboxImg" src="" alt="">
+
+        <button id="nextBtn">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
